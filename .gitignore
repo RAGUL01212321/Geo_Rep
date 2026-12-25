@@ -1,0 +1,10 @@
+rep_premsir/
+
+# Python-generated cache files
+__pycache__/
+*.py[cod]
+
+# Local virtual environments, if any are added later
+.venv/
+venv/
+env/
